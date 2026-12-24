@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New page title | IBCA – International Biological Confidence Agency</title>
+  <meta name="description" content="Short description of the page (shown by Google).">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="New page title">
+  <meta property="og:description" content="Short description of the page (shown by Google).">
+  <meta property="og:image" content="assets/img/ibca-logo-original.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/content.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- The header and menu are added automatically from assets/js/site.js -->
+  <header id="site-header"></header>
+
+  <!-- Green title band -->
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb" data-breadcrumb></div>
+      <h1>New page title</h1>
+    </div>
+  </div>
+
+  <main id="content" class="page-main">
+    <div class="container ibca">
+<!-- ============================ PAGE CONTENT STARTS HERE ============================ -->
+
+<!--
+  ======================================================================
+  HOW TO CREATE A NEW PAGE
+  1. Copy this file and rename the copy, e.g. "germany-biodefense-program.html"
+     (lower-case letters, numbers and dashes only, no spaces).
+  2. Replace "New page title" (it appears 3 times at the top of the file)
+     and the short description.
+  3. Write the content below, using the ready-made blocks (delete the
+     ones you do not need).
+  4. Add the page to the menu: open assets/js/site.js and add one line
+     in the MENU list, e.g.
+       { label: "Germany - Biodefense program", url: "germany-biodefense-program.html" },
+  ======================================================================
+-->
+
+<!-- ===================== BLOCK 1: text only (full width) ===================== -->
+<section class="block">
+  <h2>Section title</h2>
+  <p>Write a paragraph here. <strong>Bold text</strong>, <em>italic text</em>,
+     and a <a href="https://www.example.org" target="_blank" rel="noopener">link to another website</a>.</p>
+  <ul>
+    <li>A bullet point</li>
+    <li>Another bullet point</li>
+  </ul>
+</section>
+
+<!-- ===================== BLOCK 2: picture on the left, text on the right ===================== -->
+<!-- col-5 + col-7 = 12. Use col-6 + col-6 for two equal halves, col-4 + col-8, etc. -->
+<section class="block">
+  <div class="row">
+    <div class="col col-5">
+      <figure><img src="assets/images/home/my-picture.jpg" alt="Short description of the picture" loading="lazy"></figure>
+    </div>
+    <div class="col col-7">
+      <h2>Section title</h2>
+      <p>Text next to the picture.</p>
+      <p class="date">24 December 2026</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BLOCK 3: a PDF stored in Google Drive ===================== -->
+<!-- In Google Drive: Share > "Anyone with the link". Copy the file ID (the long code
+     between /d/ and /view in the link) and paste it twice below instead of FILE_ID. -->
+<section class="block">
+  <h2>Document title</h2>
+  <div class="embed embed--tall"><iframe src="https://drive.google.com/file/d/FILE_ID/preview" title="Document title" loading="lazy"></iframe></div>
+  <p class="embed-link"><a href="https://drive.google.com/file/d/FILE_ID/view" target="_blank" rel="noopener">Open the document ↗</a></p>
+</section>
+
+<!-- ===================== BLOCK 4: a link to an external web page ===================== -->
+<section class="block">
+  <a class="link-card" href="https://www.example.org/article" target="_blank" rel="noopener">
+    <span class="link-card__icon" aria-hidden="true">↗</span>
+    <span class="link-card__text"><span class="link-card__label">Source · example.org</span>
+    <span class="link-card__url">https://www.example.org/article</span></span>
+  </a>
+</section>
+
+<!-- ============================= PAGE CONTENT ENDS HERE ============================= -->
+    </div>
+  </main>
+
+  <!-- The footer is added automatically from assets/js/site.js -->
+  <footer id="site-footer"></footer>
+  <noscript><p style="text-align:center;padding:16px">Menu: <a href="index.html">Accueil</a> · <a href="news-information.html">News - Information</a> · <a href="publications.html">Publications</a></p></noscript>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
